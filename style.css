@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  color: #e2e8f0;
+  line-height: 1.6;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.box {
+  position: relative;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+.header-box {
+  text-align: center;
+  padding: 32px 25px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(99, 102, 241, 0.12));
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header-box h1 {
+  font-size: 25px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  color: #f8fafc;
+}
+
+.header-box h1 span {
+  color: #38bdf8;
+}
+
+.avatar {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border: 2px solid #38bdf8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 13px;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.1);
+}
+
+.tagline {
+  font-size: 15px;
+  color: #94a3b8;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 15px;
+  margin: 28px 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.5), transparent);
+}
+
+.box h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #f8fafc;
+}
+
+.box p {
+  font-size: 15px;
+  margin-bottom: 2px;
+  color: #cbd5e1;
+}
+
+.label {
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 30px;
+}
